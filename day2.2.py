@@ -1,11 +1,7 @@
 ﻿import numpy as np
 
-print("=" * 50)
 print("练习2：金融数据分析实战")
-print("=" * 50)
 
-# 任务1：对数收益率
-print()
 print("任务1：股票收益率计算")
 prices = np.array([100, 102, 105, 103, 107])
 print("股价:", prices)
@@ -16,7 +12,6 @@ print("对数收益率:", returns1)
 print("用np.diff结果一样:", returns2)
 print("一致:", np.allclose(returns1, returns2))
 
-# 任务2：移动平均线
 print()
 print("任务2：移动平均线")
 np.random.seed(42)
@@ -30,7 +25,6 @@ print("MA5前5个:", ma5[:5])
 print("MA20前5个:", ma20[:5])
 print("验证MA5[0]:", round(ma5[0], 4), "等于mean前5天:", round(np.mean(prices_ma[:5]), 4))
 
-# 任务3：风险分析
 print()
 print("任务3：风险分析")
 np.random.seed(42)
