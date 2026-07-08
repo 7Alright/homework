@@ -1,12 +1,8 @@
 ﻿import numpy as np
 import time
 
-print("=" * 50)
 print("练习1：矩阵运算与性能优化")
-print("=" * 50)
 
-# 任务1：矩阵乘法
-print()
 print("任务1：矩阵乘法性能对比")
 np.random.seed(42)
 A = np.random.rand(1000, 2000)
@@ -28,7 +24,6 @@ t2 = time.time()
 print("np.matmul:", round(t2 - t1, 4), "秒")
 print("结果一致:", np.allclose(r1, r2) and np.allclose(r2, r3))
 
-# 任务2：内存布局
 print()
 print("任务2：C顺序 vs F顺序")
 size = 1000
@@ -58,7 +53,6 @@ t_f_col = t2 - t1
 print("C按行:", round(t_c_row, 4), "秒", " F按行:", round(t_f_row, 4), "秒")
 print("C按列:", round(t_c_col, 4), "秒", " F按列:", round(t_f_col, 4), "秒")
 
-# 任务3：out参数
 print()
 print("任务3：避免临时内存分配")
 X = np.random.rand(500, 500)
