@@ -1,0 +1,16 @@
+import numpy as np
+np.set_printoptions(precision=4, suppress=True)
+print("练习 4：综合应用")
+np.random.seed(123)
+arr5 = np.random.rand(10)
+print("随机浮点数组（长度 10）:")
+print(arr5)
+normalized = (arr5 - arr5.min()) / (arr5.max() - arr5.min()) * 100
+print(f"\n归一化到 [0, 100]:")
+print(normalized)
+cumsum_result = np.cumsum(arr5)
+print(f"\n累计和 (cumsum):")
+print(cumsum_result)
+cummax_result = np.maximum.accumulate(normalized)
+print(f"\n累计最大值 (cummax):")
+print(cummax_result)
